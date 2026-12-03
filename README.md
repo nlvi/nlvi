@@ -5,3 +5,5 @@ I’m Netanel, a mathematician at UC Irvine. I studied computer science as an un
 ## Selected projects
 
 - [Circle Rotation Explorer](https://github.com/nlvi/circle-rotation-explorer): Reproducible experiments with symbolic return words for rotations on the circle.
+- [AMO Spectral Explorer](https://github.com/nlvi/amo-spectral-explorer): An interactive numerical explorer for almost Mathieu spectra, with analytic regression checks.
+- [EXGEN](https://github.com/nlvi/exgen): Undergraduate math exercise generation and answer feedback, with a runnable offline demo.
